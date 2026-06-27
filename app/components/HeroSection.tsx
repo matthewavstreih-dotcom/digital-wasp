@@ -21,7 +21,7 @@ export function HeroSection() {
           </p>
           <div className="mt-10">
             <a
-              href="PASTE_PERMANENT_LINK_HERE"
+              href="https://api.leadconnectorhq.com/widget/booking/2ey082Q8VDOdkdpjyXik"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-full bg-[#D7FF00] px-6 py-3 text-sm font-semibold text-black transition hover:scale-[1.01] hover:bg-[#e6ff4d]"

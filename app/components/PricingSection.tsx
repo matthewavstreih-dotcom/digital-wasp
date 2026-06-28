@@ -13,8 +13,8 @@ export function PricingSection() {
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           eyebrow="Pricing"
-          title="Fixed project pricing with fast deployment"
-          description="A premium, predictable engagement for founders and operators who want clarity and momentum."
+          title="Strategic automation projects with fixed pricing and rapid deployment"
+          description="A premium automation engagement for founders and operators who want clarity, efficiency and momentum."
         />
 
         <div className="mt-12 grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">

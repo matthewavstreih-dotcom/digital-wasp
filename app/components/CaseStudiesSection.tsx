@@ -2,25 +2,37 @@ import { SectionHeading } from "./SectionHeading";
 
 const studies = [
   {
-    title: "Emma AI Assistant",
-    client: "Lead conversion workflows",
+    title: "Lead Response Automation",
+    client: "Response time reduction",
     description:
-      "A WhatsApp-first assistant that nurtures inbound enquiries, follows up on quotes, books surveys and escalates conversations to a human when momentum is strongest.",
-    results: ["Faster lead follow-up", "More completed quote conversations", "Less dropped enquiry volume"],
+      "A structured front-office automation layer that accelerates first response, routes enquiries intelligently and creates a more consistent conversion experience.",
+    results: [
+      "Reduced response times from hours to seconds",
+      "Automated lead qualification",
+      "Increased appointment booking consistency",
+    ],
   },
   {
-    title: "StudioFlow",
-    client: "Recording studio operations",
+    title: "StudioFlow Automation",
+    client: "Studio operations and retention",
     description:
-      "A retention and operations system for studios that sends reminders, requests reviews and powers rebooking campaigns without relying on manual outreach.",
-    results: ["Improved session attendance", "More repeat bookings", "Lower admin overhead"],
+      "A retention and communications workflow that automates confirmations, reminders and rebooking journeys without introducing unnecessary friction.",
+    results: [
+      "Automated booking confirmations",
+      "Session reminders and follow-up",
+      "Review request and rebooking workflows",
+    ],
   },
   {
-    title: "Aspire Productions",
-    client: "Events and community teams",
+    title: "AI Customer Assistant",
+    client: "Customer engagement",
     description:
-      "A structured automation layer for registrations, volunteer coordination and community engagement that keeps operations calm during busy periods.",
-    results: ["Streamlined sign-ups", "Better volunteer organisation", "More consistent engagement"],
+      "A context-aware AI assistant that handles routine enquiries, provides useful responses and hands conversations to a human when it is the right move.",
+    results: [
+      "24/7 customer engagement",
+      "Context-aware conversations",
+      "Seamless human handover when required",
+    ],
   },
 ];
 
@@ -29,9 +41,9 @@ export function CaseStudiesSection() {
     <section id="case-studies" className="px-6 py-24 sm:px-8 lg:px-12">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
-          eyebrow="Case studies"
+          eyebrow="Recent automation outcomes"
           title="Systems designed for real business outcomes"
-          description="We build focused automations that reduce friction, improve service quality and create a visible ROI quickly."
+          description="We build focused automations that reduce friction, improve service quality and create measurable operational improvement."
         />
 
         <div className="mt-12 grid gap-8 lg:grid-cols-3">

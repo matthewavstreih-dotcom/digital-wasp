@@ -17,7 +17,7 @@ export function HeroSection() {
             REAL AUTOMATION. <span className="text-[#D7FF00]">REAL RESULTS.</span>
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300 sm:text-xl">
-            We build AI systems that eliminate manual admin, improve lead response times and automate repetitive business processes with measurable outcomes.
+            We design premium automation systems that streamline operations, strengthen lead response and implement AI where it creates measurable business value.
           </p>
           <div className="mt-10">
             <a

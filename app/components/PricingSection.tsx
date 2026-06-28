@@ -20,16 +20,13 @@ export function PricingSection() {
         <div className="mt-12 grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
           <div className="rounded-[2rem] border border-[#D7FF00]/30 bg-[#D7FF00]/10 p-8">
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#D7FF00]">
-              Starting from
+              PROJECT INVESTMENT
             </p>
             <div className="mt-4 flex flex-col gap-2">
-              <span className="text-sm font-semibold uppercase tracking-[0.3em] text-[#D7FF00]">
-                Projects from
-              </span>
               <span className="text-5xl font-semibold text-white">£1,450+</span>
             </div>
             <p className="mt-6 text-lg leading-8 text-zinc-300">
-              We design and implement bespoke AI automation systems tailored to your business. Most projects are deployed within 3–5 days and begin delivering value immediately.
+              Most projects begin from £1,450, with final investment depending on scope, complexity and implementation requirements.
             </p>
           </div>
 

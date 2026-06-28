@@ -1,5 +1,5 @@
 const benefits = [
-  "Free strategy session",
+  "30-minute AI Automation Audit",
   "Personalised recommendations",
   "Clear automation roadmap",
   "No obligation",
@@ -20,7 +20,7 @@ export function FooterSection() {
             Free AI Automation Audit
           </h2>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
-            We’ll spend 30 minutes reviewing your business, identifying bottlenecks and highlighting where automation can save time, improve customer experience and increase revenue.
+            In just 30 minutes, we'll identify operational bottlenecks, uncover automation opportunities and give you a clear roadmap for improving efficiency, customer experience and growth.
           </p>
 
           <ul className="mt-8 space-y-3 text-sm leading-7 text-zinc-200 sm:text-base">
@@ -39,7 +39,7 @@ export function FooterSection() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-full bg-[#D7FF00] px-6 py-3 text-sm font-semibold text-black transition hover:bg-[#e6ff4d]"
             >
-              Schedule a Discovery Call
+              Book Your Free AI Automation Audit
             </a>
           </div>
         </div>

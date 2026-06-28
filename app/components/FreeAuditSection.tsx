@@ -27,7 +27,7 @@ export function FreeAuditSection() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center rounded-full bg-[#D7FF00] px-6 py-3 text-sm font-semibold text-black transition hover:bg-[#e6ff4d]"
               >
-                Schedule a Discovery Call
+                Book Your Free AI Automation Audit
               </a>
             </div>
           </div>

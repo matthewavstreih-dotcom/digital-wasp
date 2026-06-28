@@ -46,7 +46,7 @@ export function PricingSection() {
               rel="noopener noreferrer"
               className="mt-8 inline-flex rounded-full bg-[#D7FF00] px-6 py-3 text-sm font-semibold text-black transition hover:bg-[#e6ff4d]"
             >
-              Schedule a Discovery Call
+              Book Your Free AI Automation Audit
             </a>
           </div>
         </div>
